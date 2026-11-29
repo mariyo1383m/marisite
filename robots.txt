@@ -1,0 +1,7 @@
+# mariyo.ir — Mariyo Hosseini, architect
+User-agent: *
+Allow: /
+Disallow: /404.html
+Disallow: /about/index.html
+
+Sitemap: https://mariyo.ir/sitemap.xml

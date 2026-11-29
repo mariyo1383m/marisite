@@ -12,6 +12,7 @@
     />
     <link rel="canonical" href="https://mariyo.ir/" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="author" content="Mariyo Hosseini" />
     <meta name="theme-color" content="#0C0C0C" />
     <meta name="format-detection" content="telephone=no" />
@@ -47,31 +48,105 @@
       name="twitter:description"
       content="Architecture, technology and creativity — concept and BIM, digital content and research."
     />
-    <meta name="twitter:image" content="/og.jpg" />
+    <meta name="twitter:image" content="https://mariyo.ir/og.jpg" />
+    <meta name="twitter:image:alt" content="Mariyo Hosseini — architect, portrait and work" />
+    <meta name="twitter:site" content="@TheMariyo" />
+    <meta property="og:locale" content="en_US" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://mariyo.ir/sitemap.xml" />
+    <link rel="me" href="https://instagram.com/TheMariyo" />
+    <link rel="me" href="https://t.me/TheMariyo" />
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Mariyo Hosseini",
-        "url": "/",
-        "jobTitle": "Architect",
-        "description": "Architect and designer working where architecture, technology and creativity meet: concept design, BIM with AutoCAD and Revit, digital media and research into machine learning in architecture.",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Iran",
-          "addressCountry": "IR"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://mariyo.ir/#person",
+      "name": "Mariyo Hosseini",
+      "givenName": "Mariyo",
+      "familyName": "Hosseini",
+      "jobTitle": "Architect",
+      "description": "Architect, designer and researcher working where architecture, technology and creativity meet: concept design, BIM with AutoCAD and Revit, digital media and research into machine learning in architecture.",
+      "url": "https://mariyo.ir/",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://mariyo.ir/assets/images/mariyo/portrait.jpg",
+        "caption": "Mariyo Hosseini — architect"
+      },
+      "mainEntityOfPage": "https://mariyo.ir/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Iran",
+        "addressCountry": "IR"
+      },
+      "nationality": {
+        "@type": "Country",
+        "name": "Iran"
+      },
+      "knowsLanguage": [
+        {
+          "@type": "Language",
+          "name": "Persian",
+          "alternateName": "fa"
         },
-        "knowsAbout": [
-          "Architecture",
-          "BIM",
-          "AutoCAD",
-          "Revit",
-          "Computational design",
-          "Machine learning in architecture",
-          "Digital media and video",
-          "Content creation"
-        ]
+        {
+          "@type": "Language",
+          "name": "English",
+          "alternateName": "en"
+        }
+      ],
+      "knowsAbout": [
+        "Architecture",
+        "Architectural design",
+        "BIM",
+        "Building information modelling",
+        "AutoCAD",
+        "Revit",
+        "Computational design",
+        "Machine learning in architecture",
+        "Digital media and video",
+        "Content creation"
+      ],
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Bachelor of Architecture",
+        "name": "Bachelor of Architecture"
+      },
+      "sameAs": [
+        "https://instagram.com/TheMariyo",
+        "https://t.me/TheMariyo"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://mariyo.ir/#website",
+      "url": "https://mariyo.ir/",
+      "name": "Mariyo Hosseini — Architect",
+      "alternateName": "mariyo.ir",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://mariyo.ir/#person"
       }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://mariyo.ir/#webpage",
+      "url": "https://mariyo.ir/",
+      "name": "Mariyo Hosseini — Architect | Architecture · Technology · Creativity",
+      "description": "Mariyo Hosseini — architect working where architecture, technology and creativity meet: concept and BIM, digital content and research.",
+      "isPartOf": {
+        "@id": "https://mariyo.ir/#website"
+      },
+      "about": {
+        "@id": "https://mariyo.ir/#person"
+      },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@id": "https://mariyo.ir/og.jpg"
+      }
+    }
+  ]
+}
     </script>
 
     <link
